@@ -1,0 +1,766 @@
+/* ============================================================
+   MediWatch Dark Theme — Professional Hospital Dashboard
+   ============================================================ */
+
+* {
+    font-family: "Segoe UI Variable", "Segoe UI", "Inter", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+QMainWindow,
+QWidget#centralwidget,
+QWidget#contentPanel,
+QWidget#centerContent,
+QWidget#vitalsSection,
+QWidget#vitalsContainer,
+QWidget#patientsPage,
+QWidget#logsPage,
+QWidget#settingsPage {
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+/* ---- Sidebar ---- */
+
+QFrame#sidebar {
+    background-color: #111827;
+    border: none;
+    border-right: 1px solid #1f2937;
+}
+
+QLabel#sidebarLogo {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 4px 0;
+}
+
+QLabel#sidebarSubtitle {
+    color: #b8d4f0;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+}
+
+QLabel#sidebarVersion {
+    color: #7eb3e0;
+    font-size: 11px;
+}
+
+QPushButton#btnDashboard,
+QPushButton#btnPatients,
+QPushButton#btnAlerts,
+QPushButton#btnLogs,
+QPushButton#btnSettings {
+    background-color: transparent;
+    color: #94a3b8;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    icon-size: 18px;
+}
+
+QPushButton#btnDashboard:hover,
+QPushButton#btnPatients:hover,
+QPushButton#btnAlerts:hover,
+QPushButton#btnLogs:hover,
+QPushButton#btnSettings:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    padding-left: 22px;
+}
+
+QPushButton#btnDashboard[active="true"],
+QPushButton#btnPatients[active="true"],
+QPushButton#btnAlerts[active="true"],
+QPushButton#btnLogs[active="true"],
+QPushButton#btnSettings[active="true"] {
+    background-color: #38bdf8;
+    color: #f8fafc;
+}
+
+/* ---- Top Bar ---- */
+
+QFrame#topBar {
+    background-color: #1e293b;
+    border: none;
+    border-bottom: 1px solid #334155;
+}
+
+QFrame#hospitalLogoFrame {
+    background-color: #334155;
+    border: 1px solid #475569;
+    border-radius: 12px;
+}
+
+QLabel#hospitalLogoIcon {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-radius: 18px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+QLabel#hospitalLogoText {
+    color: #38bdf8;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+QFrame#dateTimeFrame {
+    background-color: #334155;
+    border: 1px solid #475569;
+    border-radius: 10px;
+}
+
+QLabel#lblCurrentTime {
+    color: #f8fafc;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+QLabel#lblCurrentDate {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+QFrame#connectionStatusFrame {
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 20px;
+}
+
+QLabel#connectionStatusDot {
+    background-color: #10b981;
+    border-radius: 5px;
+}
+
+QLabel#connectionStatusText {
+    color: #047857;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* ---- Section Titles ---- */
+
+QLabel#patientInfoTitle,
+QLabel#vitalsSectionTitle,
+QLabel#chartsSectionTitle,
+QLabel#alertsPanelTitle,
+QLabel#activityLogTitle,
+QLabel#patientsPageTitle {
+    color: #38bdf8;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* ---- Summary Cards ---- */
+
+QWidget#summaryCardsContainer {
+    background: transparent;
+}
+
+QFrame#summaryPatientsCard,
+QFrame#summaryCriticalCard,
+QFrame#summaryNormalCard {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 18px;
+    min-height: 108px;
+}
+
+QFrame#summaryPatientsCard:hover,
+QFrame#summaryCriticalCard:hover,
+QFrame#summaryNormalCard:hover {
+    border-color: #475569;
+    background-color: #253347;
+}
+
+QLabel#summaryCardIcon {
+    font-size: 22px;
+    min-width: 28px;
+    color: #94a3b8;
+}
+
+QFrame#summaryPatientsCard {
+    border-top: 4px solid #38bdf8;
+}
+
+QFrame#summaryCriticalCard {
+    border-top: 4px solid #dc2626;
+}
+
+QFrame#summaryNormalCard {
+    border-top: 4px solid #16a34a;
+}
+
+QLabel#summaryCardTitle {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+QLabel#summaryPatientsValue {
+    color: #38bdf8;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+QLabel#summaryCriticalValue {
+    color: #dc2626;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+QLabel#summaryNormalValue {
+    color: #16a34a;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+/* ---- Vital Status Indicators ---- */
+
+QLabel#vitalStatusDot {
+    border-radius: 5px;
+    background-color: #16a34a;
+}
+
+QLabel#vitalStatusDot[statusColor="green"] {
+    background-color: #16a34a;
+}
+
+QLabel#vitalStatusDot[statusColor="yellow"] {
+    background-color: #ca8a04;
+}
+
+QLabel#vitalStatusDot[statusColor="red"] {
+    background-color: #dc2626;
+}
+
+QLabel#vitalStatusText {
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+QFrame[vital="true"][severityState="yellow"] {
+    border-color: #fde68a;
+}
+
+QFrame[vital="true"][severityState="red"] {
+    border-color: #fecaca;
+}
+
+QLabel#lblStatus[patientStatus="green"] {
+    color: #047857;
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+}
+
+QLabel#lblStatus[patientStatus="yellow"] {
+    color: #92400e;
+    background-color: #fef3c7;
+    border: 1px solid #fde68a;
+}
+
+QLabel#lblStatus[patientStatus="red"] {
+    color: #991b1b;
+    background-color: #fee2e2;
+    border: 1px solid #fecaca;
+}
+
+/* ---- Charts ---- */
+
+QWidget#chartsSection {
+    background: transparent;
+}
+
+QFrame#vitalChartFrame {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 18px;
+}
+
+QFrame#vitalChartFrame:hover {
+    border-color: #93c5fd;
+}
+
+QLabel#vitalChartTitle {
+    color: #38bdf8;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+QChartView#vitalChartView {
+    background: transparent;
+    border: none;
+}
+
+/* ---- Patient Information Card ---- */
+
+QFrame#patientInfoCard {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 18px;
+}
+
+QFrame#patientInfoCard:hover {
+    border-color: #bfdbfe;
+}
+
+QLabel#lblPatientNameCaption,
+QLabel#lblPatientIdCaption,
+QLabel#lblRoomCaption,
+QLabel#lblAgeCaption,
+QLabel#lblAttendingCaption,
+QLabel#lblStatusCaption {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QLabel#lblPatientName,
+QLabel#lblPatientId,
+QLabel#lblRoom,
+QLabel#lblAge,
+QLabel#lblAttending {
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QLabel#lblStatus {
+    color: #047857;
+    font-size: 14px;
+    font-weight: 700;
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+/* ---- Vitals Cards ---- */
+
+QFrame[vital="true"],
+QFrame#vitalHeartRate,
+QFrame#vitalSpO2,
+QFrame#vitalTemperature,
+QFrame#vitalBloodPressure,
+QFrame#vitalRespiration {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 18px;
+    min-height: 132px;
+}
+
+QFrame[vital="true"]:hover,
+QFrame#vitalHeartRate:hover,
+QFrame#vitalSpO2:hover,
+QFrame#vitalTemperature:hover,
+QFrame#vitalBloodPressure:hover,
+QFrame#vitalRespiration:hover {
+    border-color: #93c5fd;
+    background-color: #fafcff;
+}
+
+QFrame#vitalHeartRate {
+    border-top: 4px solid #ef4444;
+}
+
+QFrame#vitalSpO2 {
+    border-top: 4px solid #0ea5e9;
+}
+
+QFrame#vitalTemperature {
+    border-top: 4px solid #f59e0b;
+}
+
+QFrame#vitalBloodPressure {
+    border-top: 4px solid #8b5cf6;
+}
+
+QFrame#vitalRespiration {
+    border-top: 4px solid #10b981;
+}
+
+QLabel#vitalTitle {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+QLabel#vitalValue {
+    color: #38bdf8;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+QLabel#vitalValue[abnormal="true"] {
+    color: #dc2626;
+}
+
+QLabel#vitalValue[severityColor="green"] {
+    color: #16a34a;
+}
+
+QLabel#vitalValue[severityColor="yellow"] {
+    color: #ca8a04;
+}
+
+QLabel#vitalValue[severityColor="red"] {
+    color: #dc2626;
+}
+
+QLabel#vitalUnit {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* ---- Bottom Panels ---- */
+
+QFrame#bottomPanel {
+    background-color: #1e293b;
+    border: none;
+    border-top: 1px solid #334155;
+}
+
+QFrame#alertsPanel,
+QFrame#activityLogPanel {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 14px;
+}
+
+/* ---- Alerts Table ---- */
+
+QTableWidget#alertsTable {
+    background-color: #1e293b;
+    alternate-background-color: #253347;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    gridline-color: transparent;
+    selection-background-color: #334155;
+    selection-color: #38bdf8;
+    font-size: 13px;
+    color: #e2e8f0;
+}
+
+QTableWidget#alertsTable QHeaderView::section {
+    background-color: #334155;
+    color: #38bdf8;
+    border: none;
+    border-bottom: 1px solid #475569;
+    padding: 10px 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QTableWidget#alertsTable::item {
+    padding: 8px;
+    border-bottom: 1px solid #334155;
+}
+
+/* ---- Activity Log ---- */
+
+QTextEdit#activityLog {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: "Cascadia Code", "Consolas", "Courier New", monospace;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* ---- Scroll Area ---- */
+
+QScrollArea#centerScrollArea {
+    background-color: transparent;
+    border: none;
+}
+
+QScrollBar:vertical {
+    background: #1e293b;
+    width: 10px;
+    margin: 0;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: #94a3b8;
+    min-height: 24px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #64748b;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar:horizontal {
+    background: #1e293b;
+    height: 10px;
+    margin: 0;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #94a3b8;
+    min-width: 24px;
+    border-radius: 5px;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0;
+}
+
+/* ---- Patient Management ---- */
+
+QFrame#patientsToolbar {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+QLineEdit#patientSearchEdit {
+    background-color: #334155;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #e2e8f0;
+}
+
+QLineEdit#patientSearchEdit:focus {
+    border: 1px solid #38bdf8;
+}
+
+QPushButton#btnSearchPatients,
+QPushButton#btnClearPatientSearch,
+QPushButton#btnAddPatient,
+QPushButton#btnEditPatient,
+QPushButton#btnDeletePatient,
+QPushButton#btnReloadPatients {
+    background-color: #334155;
+    color: #38bdf8;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QPushButton#btnAddPatient {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: 1px solid #1d4ed8;
+}
+
+QPushButton#btnDeletePatient {
+    background-color: #450a0a;
+    color: #fca5a5;
+    border: 1px solid #7f1d1d;
+}
+
+QPushButton#btnSearchPatients:hover,
+QPushButton#btnClearPatientSearch:hover,
+QPushButton#btnEditPatient:hover,
+QPushButton#btnReloadPatients:hover {
+    background-color: #475569;
+}
+
+QPushButton#btnAddPatient:hover {
+    background-color: #1d4ed8;
+}
+
+QPushButton#btnDeletePatient:hover {
+    background-color: #7f1d1d;
+}
+
+QTableWidget#patientsTable {
+    background-color: #1e293b;
+    alternate-background-color: #253347;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    gridline-color: transparent;
+    selection-background-color: #334155;
+    selection-color: #38bdf8;
+    font-size: 13px;
+    color: #e2e8f0;
+}
+
+QTableWidget#patientsTable QHeaderView::section {
+    background-color: #334155;
+    color: #38bdf8;
+    border: none;
+    border-bottom: 1px solid #475569;
+    padding: 10px 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QTableWidget#patientsTable::item {
+    padding: 8px;
+    border-bottom: 1px solid #334155;
+}
+
+/* ---- Logs Page ---- */
+
+QWidget#logsPage {
+    background-color: #0f172a;
+}
+
+QLabel#logsPageTitle {
+    color: #38bdf8;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+QFrame#logsToolbar {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+QLineEdit#logSearchEdit,
+QLineEdit#logPatientFilter {
+    background-color: #334155;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #e2e8f0;
+}
+
+QComboBox#logVitalFilter,
+QComboBox#logAlertFilter {
+    background-color: #334155;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 13px;
+    color: #e2e8f0;
+}
+
+QPushButton#btnSearchLogs,
+QPushButton#btnClearLogFilters,
+QPushButton#btnReloadLogs {
+    background-color: #334155;
+    color: #38bdf8;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QPushButton#btnSearchLogs:hover,
+QPushButton#btnClearLogFilters:hover,
+QPushButton#btnReloadLogs:hover {
+    background-color: #475569;
+}
+
+QTableWidget#logsTable {
+    background-color: #1e293b;
+    alternate-background-color: #253347;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    gridline-color: transparent;
+    selection-background-color: #334155;
+    selection-color: #38bdf8;
+    font-size: 13px;
+    color: #e2e8f0;
+}
+
+QTableWidget#logsTable QHeaderView::section {
+    background-color: #334155;
+    color: #38bdf8;
+    border: none;
+    border-bottom: 1px solid #475569;
+    padding: 10px 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QTableWidget#logsTable::item {
+    padding: 8px;
+    border-bottom: 1px solid #334155;
+}
+
+/* ---- Settings Page ---- */
+
+QWidget#settingsPage {
+    background-color: #0f172a;
+}
+
+QLabel#settingsPageTitle {
+    color: #38bdf8;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+QFrame#settingsPanel {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 18px;
+}
+
+QLabel#settingsSectionTitle {
+    color: #38bdf8;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+QLineEdit#hospitalNameEdit {
+    background-color: #334155;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    padding: 8px 12px;
+    color: #e2e8f0;
+}
+
+QComboBox#themeCombo {
+    background-color: #334155;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    padding: 8px 12px;
+    min-width: 180px;
+    color: #e2e8f0;
+}
+
+QComboBox#themeCombo:hover {
+    border-color: #38bdf8;
+}
+
+QPushButton#btnApplyTheme {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-weight: 600;
+}
+
+QPushButton#btnApplyTheme:hover {
+    background-color: #1d4ed8;
+}
+
+QStackedWidget#mainStack {
+    background: transparent;
+}
