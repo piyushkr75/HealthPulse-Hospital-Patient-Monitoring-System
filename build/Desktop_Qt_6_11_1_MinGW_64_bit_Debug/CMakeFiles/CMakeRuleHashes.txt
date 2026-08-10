@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+68bacf474c06ad56c907618944529459 CMakeFiles/MediWatch_autogen
+1817d600ebd111d48acf26a91fd42f0b MediWatch_autogen/EWIEGA46WW/qrc_resources.cpp
+e6ec575bc43e03cc2ba2739ec694cf85 MediWatch_autogen/timestamp

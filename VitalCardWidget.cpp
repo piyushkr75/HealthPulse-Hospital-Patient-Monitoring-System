@@ -6,6 +6,7 @@
 #include <QHBoxLayout>
 #include <QLabel>
 #include <QPropertyAnimation>
+#include <QStyle>
 #include <QVBoxLayout>
 
 VitalCardWidget::VitalCardWidget(const QString &title,

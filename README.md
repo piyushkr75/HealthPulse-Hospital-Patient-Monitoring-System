@@ -1,67 +1,52 @@
 # MediWatch
 
-MediWatch is a Qt 6 desktop monitoring application for hospital patient vitals. It provides real-time tracking of heart rate, SpO2, temperature, blood pressure, respiration, alerts, patient management, activity logging, and theme settings.
+MediWatch is a Qt 6 desktop application for monitoring hospital patient vitals. It displays simulated real-time heart rate, SpO2, temperature, blood pressure, respiration, alerts, patient records, and activity logs.
 
-## Features
+## Requirements
 
-- Real-time vital sign simulation and visualization
-- Patient records management (add, edit, delete, search)
-- Alert tracking and popup notifications
-- Activity log and persisted history
-- Dashboard summary and charts
-- Light/dark theme support
-
-## Prerequisites
-
-- C++17 compatible compiler
+- Qt Creator 17 or newer (recommended), with the **Desktop Qt 6.11.1 MinGW 64-bit** kit installed
+- Qt 6 with the `Widgets` and `Charts` components
 - CMake 3.16 or newer
-- Qt 6 with `Widgets` and `Charts` modules installed
+- A C++17 compiler compatible with the selected Qt kit
 
-## Build Instructions
+## Run in Qt Creator
 
-1. Open a terminal in the project directory:
-   ```sh
-   cd c:\Users\Ayushsingh\Desktop\PIYUSHHHHHHH\react_projects\HealthPulse
-   ```
-2. Create a build directory:
-   ```sh
-   mkdir build
-   cd build
-   ```
-3. Generate the build files with CMake:
-   ```sh
-   cmake ..
-   ```
-4. Build the application:
-   ```sh
-   cmake --build .
-   ```
+1. Open `C:\Users\Ayushsingh\Desktop\PIYUSHHHHHHH\react_projects\MediWatch\CMakeLists.txt` in Qt Creator.
+2. When asked to configure the project, select **Desktop Qt 6.11.1 MinGW 64-bit** (or another Qt 6 MinGW kit with Widgets and Charts).
+3. Select **Build > Clean CMake Configuration** if the project was previously opened from a different folder.
+4. Select **Build > Build Project "MediWatch"** (`Ctrl+B`).
+5. Select **Run > Run** (`Ctrl+R`).
 
-## Run the Project
+Qt Creator creates the executable in its configured build directory, usually:
 
-- On Windows, run the generated executable from the build folder:
-  ```sh
-  .\MediWatch.exe
-  ```
-- On other platforms, run:
-  ```sh
-  ./MediWatch
-  ```
+```text
+build\Desktop_Qt_6_11_1_MinGW_64_bit_Debug\MediWatch.exe
+```
 
-## Notes
+## Build from a Qt Command Prompt
 
-- The project uses Qt resource files for UI and assets.
-- Make sure Qt binaries are available on the PATH or use the Qt-provided terminal environment.
+Open a terminal where the selected Qt kit is on `PATH`, then run:
 
-## Project Structure
+```powershell
+cd C:\Users\Ayushsingh\Desktop\PIYUSHHHHHHH\react_projects\MediWatch
+cmake -S . -B build -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Debug -DCMAKE_PREFIX_PATH="C:\Qt\6.11.1\mingw_64"
+cmake --build build --parallel
+.\build\MediWatch.exe
+```
 
-- `main.cpp` — application entry point
-- `mainwindow.*` — main UI and window logic
-- `AppController.*` — application coordination and business logic
-- `Patient*`, `AlertManager*`, `Logger*`, `Database*`, `Sensor*`, `ThemeManager*` — domain and service layers
-- `resources.qrc` — Qt resource manifest
+If CMake cannot find `mingw32-make`, add the kit's MinGW `bin` directory to `PATH` first-for example `C:\Qt\Tools\mingw1310_64\bin`.
 
 ## Troubleshooting
 
-- If CMake cannot find Qt, verify your Qt installation and environment settings.
-- If the build fails due to missing Qt modules, install Qt 6 and enable `Widgets` / `Charts`.
+- **`no declaration matches MainWindow::refreshAlertsTable()`**: update to the current sources; the method is declared in `mainwindow.h`.
+- **CMake cache refers to another project folder**: in Qt Creator use **Build > Clean CMake Configuration**, then build again. This happens when a build directory was copied or the project folder was renamed.
+- **Qt packages cannot be found**: select a Qt 6 kit that includes both `Widgets` and `Charts`.
+- **Missing Qt DLLs when starting the EXE outside Qt Creator**: launch it from the Qt environment or deploy it with `windeployqt`.
+
+## Project Structure
+
+- `mainwindow.*` - main UI and window logic
+- `AppController.*` - application coordination and business logic
+- `Patient*`, `AlertManager*`, `Logger*`, `Database*`, `Sensor*`, `ThemeManager*` - domain and service layers
+- `VitalCardWidget*`, `VitalChartWidget*` - dashboard visual components
+- `resources.qrc` - Qt resource manifest

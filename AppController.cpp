@@ -176,6 +176,11 @@ void AppController::loadData()
     }
 }
 
+QString AppController::currentPatientName() const
+{
+    return monitoredPatientName();
+}
+
 void AppController::dispatchVitalChange(const QString &vital,
                                        const QString &oldValue,
                                        const QString &newValue,

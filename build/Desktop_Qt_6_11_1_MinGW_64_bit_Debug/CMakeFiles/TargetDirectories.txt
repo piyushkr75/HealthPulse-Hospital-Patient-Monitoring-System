@@ -1,0 +1,5 @@
+C:/Users/Ayushsingh/Desktop/PIYUSHHHHHHH/react_projects/MediWatch/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/MediWatch.dir
+C:/Users/Ayushsingh/Desktop/PIYUSHHHHHHH/react_projects/MediWatch/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/Users/Ayushsingh/Desktop/PIYUSHHHHHHH/react_projects/MediWatch/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Ayushsingh/Desktop/PIYUSHHHHHHH/react_projects/MediWatch/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/MediWatch_autogen_timestamp_deps.dir
+C:/Users/Ayushsingh/Desktop/PIYUSHHHHHHH/react_projects/MediWatch/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/MediWatch_autogen.dir

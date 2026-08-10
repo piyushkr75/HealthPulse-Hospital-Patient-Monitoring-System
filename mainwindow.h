@@ -74,6 +74,7 @@ private:
     void animatePageTransition(int targetIndex);
     void refreshPatientsTable(const std::vector<Patient> &patients);
     void refreshLogsTable(const std::vector<LogEntry> &entries);
+    void refreshAlertsTable();
     void refreshDashboardSummary();
     void addLogRowToTable(const LogEntry &entry, int row);
     void addAlertRowToTable(const AlertRecord &alert, int row);
